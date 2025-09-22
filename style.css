@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap");
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+}
+
+main {
+	background-color: #583f79;
+	width: 20%;
+	border-radius: 12px;
+	margin: 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 30px;
+	box-shadow: 10px 3px 3px black;
+}
+
+img {
+	background-color: black;
+	padding: 15px;
+	border-radius: 12px;
+	box-shadow: 10px 5px 5px black;
+}
+
+h1 {
+	color: #c17dc0;
+	background-color: black;
+	border-radius: 20px;
+	width: 40%;
+	text-align: center;
+	box-shadow: 10px 5px 5px black;
+}
+
+.japon {
+	background-color: black;
+	color: #c17dc0;
+	border-radius: 20px;
+	width: 80%;
+	text-align: center;
+	box-shadow: 10px 5px 5px black;
+}
+
+div {
+	background: radial-gradient(black, blue, violet);
+	padding: 8px;
+	border-radius: 20px;
+	box-shadow: 10px 5px 5px black;
+}
+.decri {
+	background-color: black;
+	border-radius: 20px;
+	color: #c17dc0;
+	padding: 12px;
+	text-align: center;
+    	box-shadow: 4px 4px 5px black;
+}
